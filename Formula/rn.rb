@@ -3,8 +3,8 @@ class Rn < Formula
 
   desc "Keyboard-driven terminal UI for batch renaming"
   homepage "https://github.com/Gradipoo/tui-renamer"
-  url "https://github.com/Gradipoo/tui-renamer.git", revision: "015a6f5059f929baf5a48d3479ab70f4b044f12c"
-  version "0.1.20"
+  url "https://github.com/Gradipoo/tui-renamer.git", revision: "f9929ed8bc9613f394751ad379aa7b763f4f0e37"
+  version "0.1.21"
   license "GPL-3.0-only"
 
   depends_on "cmake" => :build
